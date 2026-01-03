@@ -1,0 +1,26 @@
+{
+  "temp_train_gpu0": {
+    "file_name": "temp_train_gpu0.json",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "temp_train_gpu1": {
+    "file_name": "temp_train_gpu1.json",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "temp_train_gpu2": {
+    "file_name": "temp_train_gpu2.json",
+    "columns": {
+      "prompt": "text"
+    }
+  },
+  "temp_train_gpu3": {
+    "file_name": "temp_train_gpu3.json",
+    "columns": {
+      "prompt": "text"
+    }
+  }
+}

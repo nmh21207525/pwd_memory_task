@@ -1,0 +1,29 @@
+### model
+model_name_or_path: ../model_qwen
+
+### method
+stage: pt
+do_train: true
+finetuning_type: full
+
+### dataset
+dataset: temp_train_gpu0
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 1
+
+### output
+output_dir: temp_output_gpu0
+logging_steps: 1
+save_steps: 100
+plot_loss: true
+overwrite_output_dir: true
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 1
+learning_rate: 0.00001     #  1e-5
+num_train_epochs: 100.0      # 100 个 epoch
+lr_scheduler_type: constant # 建议用 constant，确保 5 个 epoch 全程都是 1e-5，更利于单条记忆
+warmup_steps: 0
+pure_bf16: true
